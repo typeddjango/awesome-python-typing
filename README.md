@@ -65,11 +65,11 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 - [annotated-types](https://github.com/annotated-types/annotated-types) - Reusable constraint types to use with `typing.Annotated`.
 - [annotated-doc](https://github.com/fastapi/annotated-doc) - Document parameters, class attributes, return types, and variables inline, with `typing.Annotated`.
 - [meiga](https://github.com/alice-biometrics/meiga) - Simple, typed and monad-based Result type.
-- [option](https://github.com/MaT1g3R/option) - Rust like `Option` and `Result` types.
+- [option](https://github.com/MaT1g3R/option) - Rust like `Option` and `` types.
 - [optype](https://github.com/jorenham/optype) - Opinionated `collections.abc` and `operators` alternative: Flexible single-method protocols and typed operators with predictable names.
 - [phantom-types](https://github.com/antonagestam/phantom-types) - Phantom types.
 - [returns](https://github.com/dry-python/returns) - Make your functions return something meaningful, typed, and safe.
-- [safetywrap](https://github.com/mplanchard/safetywrap) - Fully typesafe, Rust-like Result and Option types.
+- [safetywrap](https://github.com/mplanchard/safetywrap) - Fully typesafe, Rust-like `Result` and `Option` types.
 - [useful-types](https://github.com/hauntsaninja/useful_types) - Collection of useful protocols and type aliases.
 
 ## Backports and improvements
@@ -107,12 +107,13 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 - [typeforce](https://github.com/orsinium-labs/typeforce) - CLI tool that enriches your Python environment with type annotations, empowering mypy.
 - [typesplainer](https://github.com/wasi-master/typesplainer) - A Python type explainer.
 - [typing-inspect](https://github.com/ilevkivskyi/typing_inspect) - The typing_inspect module defines experimental API for runtime inspection of types defined in the `typing` module.
+- [mypy_primer](https://github.com/hauntsaninja/mypy_primer) - Run Python type checkers over millions of lines of code.
 
 ### Helper tools to add annotations to existing code
 
 - [autotyping](https://github.com/JelleZijlstra/autotyping) - Automatically add simple return type annotations for functions (bool, None, Optional).
 - [infer-types](https://github.com/orsinium-labs/infer-types) - CLI tool to automatically infer and add type annotations into Python code.
-- [jsonschema-gentypes](https://github.com/camptocamp/jsonschema-gentypes) - Generate Python types based on TypedDict from a JSON Schema.
+- [jsonschema-gentypes](https://github.com/camptocamp/jsonschema-gentypes) - Generate Python types based on `TypedDict` from a JSON Schema.
 - [monkeytype](https://github.com/instagram/MonkeyType) - Collects runtime types of function arguments and return values, and can automatically generate stub files or even add draft type annotations directly to your code based on the types collected at runtime.
 - [no_implicit_optional](https://github.com/hauntsaninja/no_implicit_optional) - A codemod to make your implicit optional type hints [PEP 484](https://peps.python.org/pep-0484/#union-types) compliant.
 - [pyannotate](https://github.com/dropbox/pyannotate) - Insert annotations into your source code based on call arguments and return types observed at runtime.
