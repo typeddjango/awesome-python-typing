@@ -108,6 +108,7 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 - [typesplainer](https://github.com/wasi-master/typesplainer) - A Python type explainer.
 - [typing-inspect](https://github.com/ilevkivskyi/typing_inspect) - The typing_inspect module defines experimental API for runtime inspection of types defined in the `typing` module.
 - [mypy_primer](https://github.com/hauntsaninja/mypy_primer) - Run Python type checkers over millions of lines of code.
+- [crosshair](https://github.com/pschanely/crosshair) - An analysis tool for Python that blurs the line between testing and type systems.
 
 ### Helper tools to add annotations to existing code
 
