@@ -41,6 +41,7 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 - [typeguard](https://github.com/agronholm/typeguard) - Another one runtime type checker.
 - [trycast](https://github.com/davidfstr/trycast) - Parse JSON-like values whose shape is defined by typed dictionaries (TypedDicts) and other standard Python type hints.
 - [type_enforced](https://github.com/connor-makowski/type_enforced) - Fast runtime type enforcement for annotations with no dependencies. Includes fast $O(1)$ and full $O(n)$ operations.
+- [msgspec](https://github.com/jcrist/msgspec) - Fast serialization and validation library based on Python type hints, with JSON, MessagePack, TOML, and YAML support.
 
 ## Stub packages
 
