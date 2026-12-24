@@ -60,6 +60,7 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 - [jaxtyping](https://github.com/patrick-kidger/jaxtyping) - Enhanced type annotations for [PyTorch](https://pytorch.org/), Numpy, Jax, etc.
 - [types-aiobotocore](https://github.com/youtype/types_aiobotocore_docs) - Stubs for [aiobotocore](https://github.com/aio-libs/aiobotocore).
 - [typeshed](https://github.com/python/typeshed) - Collection of library stubs, with static types.
+- [pandas-stubs](https://github.com/pandas-dev/pandas-stubs) - Public type stubs for [pandas](https://github.com/pandas-dev/pandas).
 
 ## Additional types
 
