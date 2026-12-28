@@ -73,6 +73,7 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 - [returns](https://github.com/dry-python/returns) - Make your functions return something meaningful, typed, and safe.
 - [safetywrap](https://github.com/mplanchard/safetywrap) - Fully typesafe, Rust-like `Result` and `Option` types.
 - [useful-types](https://github.com/hauntsaninja/useful_types) - Collection of useful protocols and type aliases.
+- [mypy_extensions](https://github.com/python/mypy_extensions) - Defines extensions to the Python standard library typing module that are supported by the mypy type checker and the mypyc compiler.
 
 ## Backports and improvements
 
